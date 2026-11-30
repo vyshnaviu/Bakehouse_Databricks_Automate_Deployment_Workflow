@@ -6,7 +6,7 @@ targets :
     presets:
       name_prefix: 'dev-${workspace.current_user.short_name}-'
     workspace:
-      root_path: /Workspace/Bakehouse_DABs_Project/DEV/${workspace.current_user.short_name}
+      root_path: /Workspace/Bakehouse_Databricks_Lakehouse_Platform/DEV/${workspace.current_user.short_name}
 
     permissions:
       - user_name : yashaswinivustela@gmail.com
@@ -21,7 +21,7 @@ targets :
     presets:
       name_prefix: 'qa-'
     workspace:
-      root_path: /Workspace/Bakehouse_DABs_Project/QA
+      root_path: /Workspace/Bakehouse_Databricks_Lakehouse_Platform/QA
 
   prod :
     mode: production
@@ -29,4 +29,4 @@ targets :
     presets:
       name_prefix: 'prod-'
     workspace:
-      root_path: /Workspace/Bakehouse_DABs_Project/PROD
+      root_path: /Workspace/Bakehouse_Databricks_Lakehouse_Platform/PROD
