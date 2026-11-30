@@ -17,7 +17,7 @@ jobs:
     environment: ${{ github.ref_name == 'main' && 'prod' || github.ref_name }}
     defaults:
       run:
-        working-directory: asset_bundle
+        working-directory: bundle
     env:
       TARGET: ${{ github.ref_name == 'main' && 'prod' || github.ref_name }}
       DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
