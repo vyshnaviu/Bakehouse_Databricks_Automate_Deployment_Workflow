@@ -6,7 +6,7 @@ targets :
     presets:
       name_prefix: 'dev-${workspace.current_user.short_name}-'
     workspace:
-      root_path: /Workspace/Bakehouse_Databricks_Lakehouse_Platform/DEV/${workspace.current_user.short_name}
+      root_path: /Workspace/Bakehouse_Databricks_Lakehouse_Platform/DEV
 
     permissions:
       - user_name : yashaswinivustela@gmail.com
