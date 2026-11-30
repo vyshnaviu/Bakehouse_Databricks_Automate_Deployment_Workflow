@@ -7,8 +7,7 @@ targets :
       name_prefix: 'dev-${workspace.current_user.short_name}-'
     workspace:
       root_path: /Workspace/Bakehouse_DABs_Project/DEV/${workspace.current_user.short_name}
-    variables:
-      catalog : "bakehouse_dev"
+
     permissions:
       - user_name : yashaswinivustela@gmail.com
         level : CAN_RUN
@@ -22,9 +21,7 @@ targets :
     presets:
       name_prefix: 'qa-'
     workspace:
-      root_path: /Workspace/Bakehouse_DABs_Project/QA/${workspace.current_user.short_name}
-    variables:
-      catalog : "bakehouse_qa"
+      root_path: /Workspace/Bakehouse_DABs_Project/QA
 
   prod :
     mode: production
@@ -32,6 +29,4 @@ targets :
     presets:
       name_prefix: 'prod-'
     workspace:
-      root_path: /Workspace/Bakehouse_DABs_Project/PROD/${workspace.current_user.short_name}
-    variables:
-      catalog : "bakehouse_prod"
+      root_path: /Workspace/Bakehouse_DABs_Project/PROD

@@ -9,11 +9,11 @@ resources:
       continuous: false
       photon: true
       channel: CURRENT
-      catalog: ${var.catalog}
+      catalog: ${var.CATALOG}
       serverless: true
       root_path: ../notebooks/dlt_files
       configuration:
-        bakeflow.catalog: ${var.catalog}
+        bakeflow.catalog: ${var.CATALOG}
         bakeflow.brz_schema: ${var.brz_schema}
         bakeflow.slv_schema: ${var.slv_schema}
         bakeflow.gld_schema: ${var.gld_schema}

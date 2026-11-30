@@ -17,7 +17,7 @@ resources:
             notebook_path: ../notebooks/open_close_batch.ipynb
             base_parameters:
               operation: open
-              catalog: ${var.catalog}
+              catalog: ${var.CATALOG}
               meta_schema: ${var.meta_schema}
 
         - task_key: dlt_pipeline
@@ -32,7 +32,7 @@ resources:
           notebook_task:
             notebook_path: ../notebooks/dq_check.ipynb
             base_parameters:
-              catalog: ${var.catalog}
+              catalog: ${var.CATALOG}
               meta_schema: ${var.meta_schema}
               brz_schema: ${var.brz_schema}
               slv_schema: ${var.slv_schema}
@@ -45,5 +45,5 @@ resources:
             notebook_path: ../notebooks/open_close_batch.ipynb
             base_parameters:
               operation: close
-              catalog: ${var.catalog}
+              catalog: ${var.CATALOG}
               meta_schema: ${var.meta_schema}

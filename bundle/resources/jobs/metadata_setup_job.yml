@@ -1,0 +1,10 @@
+resources:
+  jobs:
+    setup_metadata_job:
+      name: setup_metadata
+      tasks:
+        - task_key: setup
+          notebook_task:
+            notebook_path: ../notebooks/setup_metadata
+            base_parameters:
+              catalog: ${var.CATALOG}
