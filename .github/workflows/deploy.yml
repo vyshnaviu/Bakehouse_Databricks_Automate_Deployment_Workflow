@@ -38,7 +38,7 @@ jobs:
         run: databricks bundle deploy -t $TARGET
 
       - name: Run metadata setup
-        run: databricks bundle run setup_metadata -t $TARGET
+        run: databricks bundle run setup_metadata_job -t $TARGET
 
       - name: Run main job
         run: databricks bundle run bakehouse_end_to_end_job -t $TARGET
