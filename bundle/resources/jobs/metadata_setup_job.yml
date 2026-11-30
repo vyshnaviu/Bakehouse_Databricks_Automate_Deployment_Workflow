@@ -5,6 +5,6 @@ resources:
       tasks:
         - task_key: setup
           notebook_task:
-            notebook_path: ../notebooks/setup_metadata
+            notebook_path: ../notebooks/setup_metadata.ipynb
             base_parameters:
               catalog: ${var.CATALOG}
