@@ -19,7 +19,7 @@ jobs:
       run:
         working-directory: bundle
     env:
-      TARGET: ${{ github.ref_name }}
+      TARGET: ${{ github.ref_name == 'main' && 'prod' || github.ref_name }}
       DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
       DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
       BUNDLE_VAR_CATALOG: ${{ vars.CATALOG }}
