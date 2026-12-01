@@ -6,7 +6,7 @@ A push or merge to the configured Git branches automatically triggers bundle val
 
 This workflow deploys the **BakeFlow Data Platform**, which includes Bronze, Silver, and Gold pipelines built on the Bakehouse dataset.
 
-The data-loading implementation and its documentation are maintained in the BakeFlow: End-to-End Databricks Data Loading Platform(YOUR_BAKEFLOW_REPOSITORY_URL).
+The data-loading implementation and its documentation are maintained in the BakeFlow: End-to-End Databricks Data Loading Platform(https://github.com/vyshnaviu/BakeFlow-End-to-End-Databricks-Data-Platform)).
 
 ## Features
 
